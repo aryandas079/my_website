@@ -2,7 +2,8 @@
 
 Personal website and 3D portfolio for Aryan Das, an Electrical Engineering undergraduate at NIT Silchar developing software across machine learning, web systems, and creative engineering.
 
-Live website: https://aryandas079.github.io/my_website/
+Live website: https://aryandas079.github.io/my_website/ 
+Live website: https://aryandas.me 
 
 ---
 
