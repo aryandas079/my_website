@@ -195,8 +195,8 @@ function liveGithubPinsProxy() {
 }
 
 export default defineConfig({
-  site: 'https://aryandas079.github.io',
-  base: '/my_website/',
+  site: 'https://aryandas.me',
+  base: '/',
   devToolbar: {
     enabled: false,
   },
