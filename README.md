@@ -144,6 +144,6 @@ The project is configured for automated deployment via GitHub Actions:
 
 ## License
 
-The source code is released under the [MIT License](LICENSE).
+The source code is released under the [MIT License](LICENSE.md).
 
 My photographs, resume, written content and case studies are **not** covered by this licence. Please don't reuse them without permission. 
