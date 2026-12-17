@@ -144,4 +144,6 @@ The project is configured for automated deployment via GitHub Actions:
 
 ## License
 
-This repository and its contents, including code, design implementations, and personal media assets, are maintained by Aryan Das.
+The source code is released under the [MIT License](LICENSE).
+
+My photographs, resume, written content and case studies are **not** covered by this licence. Please don't reuse them without permission. 
